@@ -11,7 +11,7 @@ Ask in your own words, in any language:
 - "Is this a good price?" followed by a product link, for example an LG OLED TV on PC Garage
 - "Where are the OnePlus Nord Buds 4 Stellar Black earbuds cheapest and is there a coupon code?"
 - "Can I get this cheaper at another store?" followed by a product link
-- "Show me the best electronics deals in Romania today"
+- "Show me the best deals in Romania today"
 
 Claude answers with current prices per store, the price history behind them and links to the stores.
 
