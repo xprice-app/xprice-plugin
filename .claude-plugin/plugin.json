@@ -1,0 +1,24 @@
+{
+  "name": "xprice",
+  "displayName": "xPrice",
+  "version": "1.0.0",
+  "description": "Compare prices across online stores in Romania and Italy, check whether a discount is real from the price history and find verified deals with coupon codes.",
+  "author": {
+    "name": "xPrice",
+    "url": "https://xprice.app"
+  },
+  "homepage": "https://xprice.app",
+  "repository": "https://github.com/xprice-app/xprice-plugin",
+  "privacyPolicyUrl": "https://xprice.app/en/politica-de-confidentialitate/",
+  "termsOfServiceUrl": "https://xprice.app/en/termeni-si-conditii/",
+  "documentationUrl": "https://xprice.app/en/ai/",
+  "supportUrl": "https://xprice.app/en/contact/",
+  "license": "MIT",
+  "keywords": [
+    "shopping",
+    "price-comparison",
+    "price-history",
+    "deals",
+    "coupons"
+  ]
+}
